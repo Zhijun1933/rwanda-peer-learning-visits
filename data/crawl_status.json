@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-15T03:41+00:00",
+  "last_run": "2026-12-21T16:57+00:00",
   "candidate_groups": 56,
   "new_urls_this_run": 1,
   "articles_by_status": {
     "candidate": 61,
     "error": 2,
-    "irrelevant": 67
+    "irrelevant": 68
   }
 }
